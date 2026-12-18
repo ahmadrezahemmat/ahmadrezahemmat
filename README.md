@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi, I'm Ahmadreza 👋
 
-<!--
-**ahmadrezahemmat/ahmadrezahemmat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack web developer based in Yerevan, working with React, Next.js and TypeScript. Open to web development roles in Germany.
 
-Here are some ideas to get you started:
+#### What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[MenuMarket](https://menumarket.shop)**: a menu, ordering and reservation platform for cafés and restaurants. It started as my bachelor's thesis in Iran, and in 2025 I rebuilt it as a multi-tenant platform for the Armenian market. Built with Next.js, TypeScript, Tailwind CSS, Prisma and PostgreSQL. (The source code is private.)
+
+**UIPSEC**: frontend for the admin panel of an identity-security product for Active Directory networks, built with React, TypeScript, Redux Toolkit and RTK Query.
+
+#### Tech
+
+React · Next.js · TypeScript · JavaScript · Node.js · Prisma · PostgreSQL · Tailwind CSS · Redux Toolkit · Git
+
+#### Contact
+
+[LinkedIn](https://www.linkedin.com/in/ahmadreza-hemmat-baa3a72a3) · ahmadrezahemmat91@gmail.com
